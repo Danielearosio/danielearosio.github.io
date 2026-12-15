@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniele Arosio · Data Analyst</title>
+<meta name="description" content="Portfolio di Daniele Arosio, Data Analyst junior con background Java full stack.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F7F4; --bg-alt:#EFEFEA; --card:#FFFFFF; --ink:#14151A; --muted:#50535C; --body:#3F424A;
+  --line:#E3E3DC; --accent:#0B6E69; --accent-dark:#084C48; --tag-bg:#DCEBE8; --tag-ink:#0B4F4B; --mint:#7DD3C8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+a{color:var(--accent)} a:hover{color:var(--accent-dark)}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
+h2{font-size:36px;line-height:1.15;letter-spacing:-0.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+
+/* nav */
+.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:20px}
+.brand{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
+.nav-links{display:flex;flex-wrap:wrap;gap:24px;font-size:15px;font-weight:500}
+.nav-links a{color:var(--ink);text-decoration:none}
+.nav-links a:hover{color:var(--accent)}
+
+/* buttons */
+.btn{display:inline-block;min-height:48px;padding:12px 24px;border-radius:8px;font-weight:600;text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-dark);color:#fff}
+.btn-outline{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+.btn-mint{background:var(--mint);color:#0F1A19}
+.btn-mint:hover{background:#9AE3DA;color:#0F1A19}
+.btn-outline-dark{border:1.5px solid #5A5E6A;color:var(--bg)}
+.btn-outline-dark:hover{border-color:var(--mint);color:var(--mint)}
+
+/* hero */
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:88px;padding-bottom:96px}
+.hero-text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-0.03em}
+.hero p{margin:0;font-size:19px;color:var(--muted);max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.hero-art{flex:0 1 400px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.hero-art svg{display:block;width:100%;height:auto}
+
+/* about */
+.about{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{display:flex;flex-wrap:wrap;gap:56px}
+.about .col{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.about p{margin:0;font-size:17px;color:var(--body)}
+.steps{gap:16px !important}
+.step{display:flex;gap:16px;align-items:flex-start}
+.step .n{flex:none;width:36px;height:36px;border-radius:50%;background:var(--tag-bg);color:var(--tag-ink);font-weight:700;display:flex;align-items:center;justify-content:center}
+.step b{display:block;font-size:18px;font-weight:600}
+.step span{color:var(--muted)}
+
+/* skills */
+.stack{display:flex;flex-direction:column;gap:36px}
+.grid{display:flex;flex-wrap:wrap;gap:16px}
+.skill{flex:1 1 240px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.skill h3{font-size:20px}
+.skill p{margin:0;color:var(--muted)}
+
+/* projects */
+.projects{background:var(--bg-alt);border-top:1px solid var(--line)}
+.lead{margin:0;font-size:17px;color:var(--muted);max-width:640px}
+.featured{background:var(--ink);color:var(--bg);border-radius:16px;padding:40px;display:flex;flex-wrap:wrap;gap:40px}
+.featured .left{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.featured .right{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.featured .label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mint)}
+.featured h3{font-size:30px;line-height:1.2;letter-spacing:-0.02em}
+.featured p{margin:0;font-size:17px;color:#C9CBD1}
+.featured .tag{background:#23262F;color:#E6E7EB}
+.featured a{color:var(--mint);font-weight:600}
+.featured a:hover{color:#fff}
+.box{border:1px solid #343843;border-radius:12px;padding:16px 20px}
+.box small{display:block;font-size:13px;color:#9EA2AD}
+.box div{font-weight:500}
+.card{flex:1 1 320px;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.card .label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-size:22px;line-height:1.25}
+.card p{margin:0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{padding:4px 12px;border-radius:999px;background:var(--tag-bg);color:var(--tag-ink);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:20px;font-weight:600;margin-top:auto}
+
+/* process */
+.process{display:flex;flex-wrap:wrap;gap:24px}
+.process div{flex:1 1 180px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.process .num{font-family:'Space Grotesk',Inter,sans-serif;font-weight:700;font-size:32px;color:var(--accent)}
+.process b{font-size:18px;font-weight:600}
+.process span{color:var(--muted)}
+
+/* contact */
+.contact{background:var(--ink);color:var(--bg)}
+.contact .wrap{display:flex;flex-direction:column;gap:24px}
+.contact h2{font-size:clamp(32px,4.5vw,44px);line-height:1.12;max-width:720px}
+.contact p{margin:0;font-size:18px;color:#C9CBD1;max-width:560px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+footer{background:var(--ink);border-top:1px solid #2A2D36}
+footer .wrap{padding-top:24px;padding-bottom:24px;font-size:14px;color:#9EA2AD}
+
+@media (max-width:640px){
+  section{padding:64px 0}
+  .featured{padding:28px}
+  .card{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <div class="brand">Daniele Arosio</div>
+    <nav class="nav-links" aria-label="Navigazione principale">
+      <a href="#chi-sono">Chi sono</a>
+      <a href="#competenze">Competenze</a>
+      <a href="#progetti">Progetti</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="eyebrow">Data Analyst junior · Background Java full stack</div>
+      <h1>Dai dati alle decisioni, con il rigore di chi scrive codice.</h1>
+      <p>Sono Daniele. Dopo anni di sviluppo Java front end e back end, mi occupo di analisi dei dati: costruisco query pulite, pipeline affidabili e dashboard che rispondono a domande di business.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#progetti">Guarda i progetti</a>
+        <a class="btn btn-outline" href="#">Scarica il CV</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 352 280" aria-hidden="true">
+        <line x1="16" y1="248" x2="336" y2="248" stroke="#CFCFC6" stroke-width="2"/>
+        <line x1="16" y1="188" x2="336" y2="188" stroke="#ECECE6" stroke-width="1"/>
+        <line x1="16" y1="128" x2="336" y2="128" stroke="#ECECE6" stroke-width="1"/>
+        <line x1="16" y1="68" x2="336" y2="68" stroke="#ECECE6" stroke-width="1"/>
+        <rect x="32" y="168" width="36" height="80" rx="4" fill="#9CCBC5"/>
+        <rect x="88" y="140" width="36" height="108" rx="4" fill="#9CCBC5"/>
+        <rect x="144" y="152" width="36" height="96" rx="4" fill="#9CCBC5"/>
+        <rect x="200" y="104" width="36" height="144" rx="4" fill="#4F9F97"/>
+        <rect x="256" y="84" width="36" height="164" rx="4" fill="#0B6E69"/>
+        <polyline points="50,150 106,122 162,136 218,86 274,60" fill="none" stroke="#14151A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="50" cy="150" r="5" fill="#14151A"/>
+        <circle cx="106" cy="122" r="5" fill="#14151A"/>
+        <circle cx="162" cy="136" r="5" fill="#14151A"/>
+        <circle cx="218" cy="86" r="5" fill="#14151A"/>
+        <circle cx="274" cy="60" r="5" fill="#14151A"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<section id="chi-sono" class="about">
+  <div class="wrap">
+    <div class="col">
+      <h2>Chi sono</h2>
+      <p>Vengo dal mondo dello sviluppo software: ho lavorato su applicazioni web in Java, dall'interfaccia ai servizi e ai database. Questa base mi permette di capire come nascono i dati, come vengono salvati e dove si rompono.</p>
+      <p>Oggi uso quel bagaglio per fare analisi: pongo domande ai dati, verifico le ipotesi con SQL e Python e racconto i risultati in modo che chi decide possa agire. [Aggiungi qui una frase sul tuo obiettivo e sul settore che ti interessa.]</p>
+    </div>
+    <div class="col steps">
+      <div class="step"><div class="n">1</div><div><b>Sviluppo Java front end e back end</b><span>Spring, API REST, database relazionali, lavoro in team e versionamento.</span></div></div>
+      <div class="step"><div class="n">2</div><div><b>Dati, SQL e modellazione</b><span>Query avanzate, schemi, qualità del dato, pipeline di raccolta.</span></div></div>
+      <div class="step"><div class="n">3</div><div><b>Analisi e visualizzazione</b><span>Python, dashboard BI e storytelling orientato alle decisioni.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="competenze">
+  <div class="wrap stack">
+    <h2>Competenze</h2>
+    <div class="grid">
+      <div class="skill"><h3>SQL</h3><p>PostgreSQL / MySQL, join, CTE, window function, ottimizzazione delle query, modellazione.</p></div>
+      <div class="skill"><h3>Python</h3><p>pandas, NumPy, matplotlib, seaborn, plotly. Pulizia, analisi esplorativa, notebook riproducibili.</p></div>
+      <div class="skill"><h3>BI e Excel</h3><p>Power BI [o Tableau], modelli dati, misure DAX, Excel avanzato, dashboard per il business.</p></div>
+      <div class="skill"><h3>Java e backend</h3><p>Spring Boot, JDBC / JPA, API REST, Git. Automazione della raccolta e dell'integrazione dei dati.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="progetti" class="projects">
+  <div class="wrap stack">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <h2>Progetti</h2>
+      <p class="lead">Quattro progetti, ognuno con una domanda precisa, i dati usati, il metodo e cosa consiglierei di fare.</p>
+    </div>
+
+    <div class="featured">
+      <div class="left">
+        <div class="label">Progetto 01 · In evidenza</div>
+        <h3>Pipeline end-to-end: da Spring Boot alla dashboard</h3>
+        <p>Un'applicazione Java raccoglie dati da un'API pubblica [indica quale], li salva su PostgreSQL e li rende disponibili per l'analisi in Python. I risultati finiscono in una dashboard interattiva. Il progetto che unisce le due anime del mio profilo.</p>
+        <div class="tags">
+          <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Streamlit</span>
+        </div>
+        <div class="links" style="margin-top:4px">
+          <a href="https://github.com/Danielearosio">Codice su GitHub</a>
+          <a href="#">Apri la dashboard</a>
+        </div>
+      </div>
+      <div class="right">
+        <div class="box"><small>Domanda</small><div>[Quale domanda di business risolve?]</div></div>
+        <div class="box"><small>Risultato</small><div>[Cosa hai scoperto, in una frase]</div></div>
+        <div class="box"><small>Raccomandazione</small><div>[Cosa consigli di fare]</div></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="label">Progetto 02</div>
+        <h3>Analisi esplorativa e dashboard</h3>
+        <p>Pulizia e analisi di un dataset reale [ISTAT, Eurostat o Kaggle] per capire [la tua domanda]. Dashboard finale con i filtri principali.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Power BI</span></div>
+        <div class="links"><a href="#">Codice</a><a href="#">Dashboard</a></div>
+      </article>
+      <article class="card">
+        <div class="label">Progetto 03</div>
+        <h3>Database e analisi in SQL</h3>
+        <p>Schema relazionale progettato da zero per [ambito: e-commerce, sport, finanza...] e analisi con CTE e window function per rispondere a domande su [tema].</p>
+        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Modellazione</span></div>
+        <div class="links"><a href="#">Codice</a><a href="#">Schema e query</a></div>
+      </article>
+      <article class="card">
+        <div class="label">Progetto 04</div>
+        <h3>Case study di business</h3>
+        <p>Una domanda concreta, ad esempio [Perché calano le vendite? Quali clienti rischiano di andarsene?], con analisi, conclusioni e raccomandazioni operative.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Storytelling</span></div>
+        <div class="links"><a href="#">Codice</a><a href="#">Leggi il report</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap stack">
+    <h2>Come lavoro</h2>
+    <div class="process">
+      <div><span class="num">01</span><b>Domanda</b><span>Parto dal problema di business, non dallo strumento.</span></div>
+      <div><span class="num">02</span><b>Dati</b><span>Individuo le fonti e ne verifico la qualità.</span></div>
+      <div><span class="num">03</span><b>Analisi</b><span>SQL e Python, con codice pulito e riproducibile.</span></div>
+      <div><span class="num">04</span><b>Risultato</b><span>Grafici chiari, un messaggio per ogni vista.</span></div>
+      <div><span class="num">05</span><b>Azione</b><span>Chiudo sempre con una raccomandazione concreta.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contatti" class="contact">
+  <div class="wrap">
+    <h2>Cerchi un data analyst che sa anche scrivere codice di produzione?</h2>
+    <p>Scrivimi: sono disponibile per colloqui, collaborazioni e progetti sui dati.</p>
+    <div class="contact-actions">
+      <a class="btn btn-mint" href="mailto:[tua@email.it]">[tua@email.it]</a>
+      <a class="btn btn-outline-dark" href="#">LinkedIn</a>
+      <a class="btn btn-outline-dark" href="https://github.com/Danielearosio">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Daniele Arosio · Data Analyst · 2026</div>
+</footer>
+
+</body>
+</html>
