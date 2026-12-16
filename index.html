@@ -195,50 +195,42 @@ footer .wrap{padding-top:24px;padding-bottom:24px;font-size:14px;color:#9EA2AD}
   <div class="wrap stack">
     <div style="display:flex;flex-direction:column;gap:12px">
       <h2>Progetti</h2>
-      <p class="lead">Quattro progetti, ognuno con una domanda precisa, i dati usati, il metodo e cosa consiglierei di fare.</p>
+      <p class="lead">Tre progetti, ognuno con una domanda precisa, il metodo e cosa consiglierei di fare. I dati dei progetti 01 e 02 sono sintetici (generati con un seed fisso, riproducibili): il valore sta nel metodo.</p>
     </div>
 
     <div class="featured">
       <div class="left">
         <div class="label">Progetto 01 · In evidenza</div>
-        <h3>Pipeline end-to-end: da Spring Boot alla dashboard</h3>
-        <p>Un'applicazione Java raccoglie dati da un'API pubblica [indica quale], li salva su PostgreSQL e li rende disponibili per l'analisi in Python. I risultati finiscono in una dashboard interattiva. Il progetto che unisce le due anime del mio profilo.</p>
+        <h3>Perché il fatturato di un e-commerce smette di crescere?</h3>
+        <p>Analisi in Python di un e-commerce che cresce per 16 mesi e poi si ferma. Retention per coorte, segmentazione RFM e un test statistico sul cambio della soglia di spedizione gratuita, con controllo per canale di acquisizione.</p>
         <div class="tags">
-          <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Streamlit</span>
+          <span class="tag">Python</span><span class="tag">pandas</span><span class="tag">matplotlib</span><span class="tag">Statistica</span>
         </div>
         <div class="links" style="margin-top:4px">
-          <a href="https://github.com/Danielearosio">Codice su GitHub</a>
-          <a href="#">Apri la dashboard</a>
+          <a href="https://github.com/Danielearosio/02-retention-rfm-case-study">Codice e report su GitHub</a>
         </div>
       </div>
       <div class="right">
-        <div class="box"><small>Domanda</small><div>[Quale domanda di business risolve?]</div></div>
-        <div class="box"><small>Risultato</small><div>[Cosa hai scoperto, in una frase]</div></div>
-        <div class="box"><small>Raccomandazione</small><div>[Cosa consigli di fare]</div></div>
+        <div class="box"><small>Domanda</small><div>La nuova soglia di spedizione gratuita (da 29 a 49 euro) ha ridotto i riacquisti?</div></div>
+        <div class="box"><small>Risultato</small><div>Riacquisto a 60 giorni dal 18,2% al 10,4% (-7,8 punti, p &lt; 0,001), mentre il valore medio dell'ordine sale da 116 a 127 euro.</div></div>
+        <div class="box"><small>Raccomandazione</small><div>Test A/B sulla soglia, soglia intermedia, e rivedere il budget su paid_social.</div></div>
       </div>
     </div>
 
     <div class="grid">
       <article class="card">
         <div class="label">Progetto 02</div>
-        <h3>Analisi esplorativa e dashboard</h3>
-        <p>Pulizia e analisi di un dataset reale [ISTAT, Eurostat o Kaggle] per capire [la tua domanda]. Dashboard finale con i filtri principali.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Power BI</span></div>
-        <div class="links"><a href="#">Codice</a><a href="#">Dashboard</a></div>
+        <h3>Analisi SQL di un e-commerce</h3>
+        <p>Schema relazionale e 8 query con CTE, window function, retention per coorte e segmentazione RFM per rispondere a domande di business. Gli stessi risultati del progetto 01, calcolati interamente in SQL.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">CTE e window function</span><span class="tag">Modellazione</span></div>
+        <div class="links"><a href="https://github.com/Danielearosio/01-sql-ecommerce-analytics">Codice e query</a></div>
       </article>
       <article class="card">
         <div class="label">Progetto 03</div>
-        <h3>Database e analisi in SQL</h3>
-        <p>Schema relazionale progettato da zero per [ambito: e-commerce, sport, finanza...] e analisi con CTE e window function per rispondere a domande su [tema].</p>
-        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL</span><span class="tag">Modellazione</span></div>
-        <div class="links"><a href="#">Codice</a><a href="#">Schema e query</a></div>
-      </article>
-      <article class="card">
-        <div class="label">Progetto 04</div>
-        <h3>Case study di business</h3>
-        <p>Una domanda concreta, ad esempio [Perché calano le vendite? Quali clienti rischiano di andarsene?], con analisi, conclusioni e raccomandazioni operative.</p>
-        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Storytelling</span></div>
-        <div class="links"><a href="#">Codice</a><a href="#">Leggi il report</a></div>
+        <h3>Pipeline dati meteo in Java</h3>
+        <p>Applicazione Spring Boot che scarica dati meteo giornalieri da un'API pubblica, li salva in un database con caricamento idempotente e li espone con API REST. Con test automatici.</p>
+        <div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">REST</span><span class="tag">SQLite</span></div>
+        <div class="links"><a href="https://github.com/Danielearosio/03-java-weather-pipeline">Codice su GitHub</a></div>
       </article>
     </div>
   </div>
