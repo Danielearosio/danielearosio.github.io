@@ -92,6 +92,14 @@ section{padding:88px 0}
 .tag{padding:4px 12px;border-radius:999px;background:var(--tag-bg);color:var(--tag-ink);font-size:14px}
 .links{display:flex;flex-wrap:wrap;gap:20px;font-weight:600;margin-top:auto}
 
+/* grafici */
+.figs{display:flex;flex-wrap:wrap;gap:16px}
+.fig{flex:1 1 320px;min-width:0;margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.fig.wide{flex-basis:100%}
+.fig img{display:block;width:100%;height:auto;border-radius:8px}
+.fig figcaption{font-size:15px;color:var(--muted)}
+.fig figcaption b{color:var(--ink)}
+
 /* process */
 .process{display:flex;flex-wrap:wrap;gap:24px}
 .process div{flex:1 1 180px;min-width:0;display:flex;flex-direction:column;gap:8px}
@@ -195,12 +203,12 @@ footer .wrap{padding-top:24px;padding-bottom:24px;font-size:14px;color:#9EA2AD}
   <div class="wrap stack">
     <div style="display:flex;flex-direction:column;gap:12px">
       <h2>Progetti</h2>
-      <p class="lead">Tre progetti, ognuno con una domanda precisa, il metodo e cosa consiglierei di fare. I dati dei progetti 01 e 02 sono sintetici (generati con un seed fisso, riproducibili): il valore sta nel metodo.</p>
+      <p class="lead">Tre progetti, ognuno con una domanda precisa, il metodo e cosa consiglierei di fare. I dati del case study e del progetto SQL sono sintetici (generati con un seed fisso, riproducibili): il valore sta nel metodo.</p>
     </div>
 
     <div class="featured">
       <div class="left">
-        <div class="label">Progetto 01 · In evidenza</div>
+        <div class="label">In evidenza · Python</div>
         <h3>Perché il fatturato di un e-commerce smette di crescere?</h3>
         <p>Analisi in Python di un e-commerce che cresce per 16 mesi e poi si ferma. Retention per coorte, segmentazione RFM e un test statistico sul cambio della soglia di spedizione gratuita, con controllo per canale di acquisizione.</p>
         <div class="tags">
@@ -217,16 +225,31 @@ footer .wrap{padding-top:24px;padding-bottom:24px;font-size:14px;color:#9EA2AD}
       </div>
     </div>
 
+    <div class="figs">
+      <figure class="fig wide">
+        <img src="grafico-andamento.png" alt="Grafico con ricavo mensile, ordini al mese e valore medio dell'ordine: gli ordini calano dopo il cambio di soglia, il valore medio sale" loading="lazy">
+        <figcaption><b>Il fatturato si ferma, ma non per i carrelli.</b> Dopo il cambio di soglia gli ordini al mese calano da 571 a 462, mentre il valore medio dell'ordine sale da 116 a 127 euro.</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="grafico-riacquisto.png" alt="Linea della quota di clienti che riacquista entro 60 giorni, per mese del primo ordine, con un calo dopo la nuova soglia" loading="lazy">
+        <figcaption><b>Il riacquisto crolla.</b> La quota di clienti che ordina di nuovo entro 60 giorni passa dal 18,2% al 10,4% (differenza -7,8 punti, p &lt; 0,001).</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="grafico-canali.png" alt="Barre orizzontali con il riacquisto a 60 giorni per canale di acquisizione: paid_social è il più basso" loading="lazy">
+        <figcaption><b>Non tutti i canali sono uguali.</b> I clienti da paid_social riacquistano l'8,2% delle volte, contro il 20,0% di referral: un'indicazione per spostare il budget.</figcaption>
+      </figure>
+    </div>
+
     <div class="grid">
       <article class="card">
-        <div class="label">Progetto 02</div>
+        <div class="label">SQL</div>
         <h3>Analisi SQL di un e-commerce</h3>
-        <p>Schema relazionale e 8 query con CTE, window function, retention per coorte e segmentazione RFM per rispondere a domande di business. Gli stessi risultati del progetto 01, calcolati interamente in SQL.</p>
+        <p>Schema relazionale e 8 query con CTE, window function, retention per coorte e segmentazione RFM per rispondere a domande di business. Gli stessi risultati del case study in evidenza, calcolati interamente in SQL.</p>
         <div class="tags"><span class="tag">SQL</span><span class="tag">CTE e window function</span><span class="tag">Modellazione</span></div>
         <div class="links"><a href="https://github.com/Danielearosio/01-sql-ecommerce-analytics">Codice e query</a></div>
       </article>
       <article class="card">
-        <div class="label">Progetto 03</div>
+        <div class="label">Java</div>
         <h3>Pipeline dati meteo in Java</h3>
         <p>Applicazione Spring Boot che scarica dati meteo giornalieri da un'API pubblica, li salva in un database con caricamento idempotente e li espone con API REST. Con test automatici.</p>
         <div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">REST</span><span class="tag">SQLite</span></div>
