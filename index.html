@@ -88,6 +88,8 @@ section{padding:88px 0}
 .card .label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .card h3{font-size:22px;line-height:1.25}
 .card p{margin:0;color:var(--muted)}
+.card.wide{flex-basis:100%}
+.card img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tag{padding:4px 12px;border-radius:999px;background:var(--tag-bg);color:var(--tag-ink);font-size:14px}
 .links{display:flex;flex-wrap:wrap;gap:20px;font-weight:600;margin-top:auto}
@@ -185,7 +187,7 @@ footer .wrap{padding-top:24px;padding-bottom:24px;font-size:14px;color:#9EA2AD}
     <div class="grid">
       <div class="skill"><h3>SQL</h3><p>MySQL: unire più tabelle, query complesse, progettazione dei database.</p></div>
       <div class="skill"><h3>Python</h3><p>pandas e matplotlib. Pulizia dei dati, analisi e grafici.</p></div>
-      <div class="skill"><h3>Excel e report</h3><p>Excel, tabelle e grafici per presentare i risultati a chi deve decidere.</p></div>
+      <div class="skill"><h3>Power BI e report</h3><p>Power BI: dashboard interattive con filtri e grafici. Presentazione dei risultati in modo chiaro, per chi deve decidere.</p></div>
       <div class="skill"><h3>Java e backend</h3><p>Spring Boot, accesso ai database, API REST, Git. Automazione della raccolta dei dati.</p></div>
     </div>
   </div>
@@ -195,7 +197,7 @@ footer .wrap{padding-top:24px;padding-bottom:24px;font-size:14px;color:#9EA2AD}
   <div class="wrap stack">
     <div style="display:flex;flex-direction:column;gap:12px">
       <h2>Progetti</h2>
-      <p class="lead">Tre progetti, ognuno con una domanda precisa, il metodo e cosa consiglierei di fare. I dati del case study e del progetto SQL sono sintetici (generati con un seed fisso, riproducibili): il valore sta nel metodo.</p>
+      <p class="lead">Quattro progetti, ognuno con una domanda precisa, il metodo e cosa consiglierei di fare. I dati del case study e del progetto SQL sono sintetici (generati con un seed fisso, riproducibili): il valore sta nel metodo.</p>
     </div>
 
     <div class="featured">
@@ -231,6 +233,14 @@ footer .wrap{padding-top:24px;padding-bottom:24px;font-size:14px;color:#9EA2AD}
         <p>Applicazione Java (Spring Boot) che scarica dati meteo da un servizio pubblico, li salva in un database senza duplicarli e li rende disponibili tramite API REST. Con test automatici.</p>
         <div class="tags"><span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">REST</span><span class="tag">Database</span></div>
         <div class="links"><a href="https://github.com/Danielearosio/03-java-weather-pipeline">Codice su GitHub</a></div>
+      </article>
+      <article class="card wide">
+        <div class="label">Power BI</div>
+        <h3>Dashboard interattiva delle vendite</h3>
+        <p>Dashboard costruita con i dati del case study: ricavo, ordini e valore medio, andamento mese per mese, vendite per categoria e un filtro per canale di acquisizione. Mostra che il ricavo smette di crescere dopo l'autunno 2025.</p>
+        <img src="dashboard-vendite.png" alt="Dashboard Power BI con titolo, tre indicatori (ordini, ricavo netto, valore medio ordine), grafico del ricavo mensile e grafico del ricavo per categoria" loading="lazy">
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">Dashboard</span><span class="tag">Filtri</span></div>
+        <div class="links"><a href="https://github.com/Danielearosio/02-retention-rfm-case-study/tree/main/powerbi">File e descrizione</a></div>
       </article>
     </div>
   </div>
